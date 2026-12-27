@@ -1,0 +1,273 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f7f7f0;
+    color: #203f37;
+}
+
+header {
+    height: 100px;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #deded5;
+}
+
+.logo {
+    font-size: 36px;
+    font-weight: bold;
+    letter-spacing: -2px;
+}
+
+nav {
+    display: flex;
+    gap: 35px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+}
+
+.giohang {
+    background-color: #203f37;
+    color: white;
+    padding: 15px 22px;
+    border-radius: 30px;
+    font-size: 14px;
+}
+
+.gioithieu {
+    padding: 55px 20px 45px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.gioithieu gt {
+    display: block;
+    font-size: 12px;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.gioithieu h1 {
+    font-size: 46px;
+    line-height: 1.15;
+    margin-bottom: 18px;
+}
+
+.gioithieu p {
+    color: #85877e;
+    font-size: 16px;
+}
+
+.thongtin {
+    border-left: 1px solid #aaa;
+    padding: 5px 0 5px 25px;
+    margin-right: 5px;
+    line-height: 1.7;
+}
+
+.thongtin strong {
+    font-size: 14px;
+}
+
+.thongtin p {
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+main {
+    padding: 0 20px 35px;
+}
+
+.tieude {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.tieude h2 {
+    font-size: 24px;
+}
+
+.tieude p {
+    color: #85877e;
+    font-size: 13px;
+}
+
+.danhsach {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.sanpham {
+    background-color: white;
+    border: 1px solid #e1e1d9;
+    border-radius: 17px;
+    overflow: hidden;
+}
+
+.hinhanh {
+    height: 160px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.hinhanh img {
+    width: 150px;
+    height: 130px;
+    object-fit: contain;
+}
+
+.hinhanh small {
+    position: absolute;
+    right: 17px;
+    bottom: 12px;
+    color: #777;
+    font-size: 12px;
+}
+
+.yeuthich {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background-color: #f7f7f0;
+    padding: 8px 12px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.sanpham1 .hinhanh {
+    background-color: #dfe8d9;
+}
+
+.sanpham2 .hinhanh {
+    background-color: #e6e6df;
+}
+
+.sanpham3 .hinhanh {
+    background-color: #efe4d6;
+}
+
+.sanpham4 .hinhanh {
+    background-color: #e3e6ed;
+}
+
+.sanpham5 .hinhanh {
+    background-color: #eee3dd;
+}
+
+.sanpham6 .hinhanh {
+    background-color: #e2e5df;
+}
+
+.noidung {
+    padding: 20px;
+    border-top: 1px solid #e5e5df;
+}
+
+.loai {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #85877e;
+    margin-bottom: 13px;
+}
+
+.noidung h3 {
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.mota {
+    color: #85877e;
+    font-size: 13px;
+    margin-bottom: 22px;
+}
+
+.giatien {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.giatien strong {
+    font-size: 16px;
+}
+
+.giatien a {
+    text-decoration: none;
+    color: #203f37;
+    background-color: #f0f0e8;
+    padding: 12px 14px;
+    border-radius: 7px;
+    font-size: 13px;
+}
+
+.giatien a:hover {
+    background-color: #203f37;
+    color: white;
+}
+
+footer {
+    border-top: 1px solid #deded5;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    color: #85877e;
+    font-size: 12px;
+}
+
+@media (max-width: 768px) {
+    header {
+        height: auto;
+        padding: 20px;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    .gioithieu {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 25px;
+    }
+
+    .gioithieu h1 {
+        font-size: 35px;
+    }
+
+    .danhsach {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .danhsach {
+        grid-template-columns: 1fr;
+    }
+
+    .tieude {
+        align-items: flex-start;
+        gap: 10px;
+        flex-direction: column;
+    }
+}

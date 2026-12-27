@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Form Báo Cáo Lỗi</title>
+</head>
+<body>
+    <header>
+        <h1>Form Báo Cáo Lỗi (Bug Report)</h1>
+        <p><b>KHOA CÔNG NGHỆ SỐ - SOFTWARE TESTING</b></p>
+        <p>
+            Công cụ thực tế trong quy trình QA/Testing - Học phần kiểm thử phần mềm
+        </p>
+    </header>
+    <hr>
+    <main>
+        <section>
+            <h1>1. Người báo cáo</h1>
+            <label for="hoten">Họ tên / MSSV *</label>
+            <br>
+            <input type="text" id="hoten" name="hoten" value="Nguyễn Văn A - 21520001">
+            <br><br>
+            <label for="emai">Email liên hệ *</label>
+            <br>
+            <input type="email" id="email" name="email" value="msv@sv.ute.udn.vn">
+        </section>
+        <hr>
+        <section>
+            <h2>2. Thông tin lỗi</h2>
+            <label for="tieude">Tiêu đề lỗi (ngắn gọn, súc tích) *</label>
+            <br>
+            <input type="text" id="tieude" name="tieude"
+                   placeholder="VD: Nút Đăng nhập không phản hồi khi nhập sai mật khấu">
+            <p>Nên theo format: [Chức năng] + [Hành vi sai] + [Điều kiện]</p>
+            <label for="module">Module / Màn hình bị lỗi *</label>
+            </label>
+            <br>
+            <select id="module" name="module">
+                <option value="">-- Chọn module --</option>
+                <option value="dangnhap">Đăng nhập</option>
+                <option value="dangky">Đăng ký</option>
+                <option value="trangchu">Trang chủ</option>
+                <option value="thanhtoan">Thanh toán</option>
+                <option value="taikhoan">Quản lý tài khoản</option>
+            </select>
+            <br><br>
+            <label for="moitruong">
+                Môi trường tái hiện
+            </label>
+            <br>
+            <select id="moitruong" name="moitruong">
+                <option>Chrome – Windows</option>
+                <option>Edge – Windows</option>
+                <option>Firefox – Windows</option>
+                <option>Chrome – Android</option>
+                <option>Safari – macOS</option>
+            </select>
+        </section>
+        <hr>
+        <section>
+            <h2>3. Mức độ ưu tiên & Nghiêm trọng</h2>
+            <fieldset>
+                <legend>Priority (Ưu tiên xử lý) *</legend>
+                <input type="radio"
+                       id="low"
+                       name="priority"
+                       value="low">
+                <label for="low">Low</label>
+                <br>
+                <input type="radio"
+                       id="medium"
+                       name="priority"
+                       value="medium"
+                       checked>
+                <label for="medium">Medium</label>
+                <br>
+                <input type="radio"
+                       id="high"
+                       name="priority"
+                       value="high">
+                <label for="high">High</label>
+            </fieldset>
+            <br>
+            <fieldset>
+                <legend>Severity (Mức ảnh hưởng) *</legend>
+                <input type="radio"
+                       id="minor"
+                       name="severity"
+                       value="minor">
+                <label for="minor">Minor</label>
+                <br>
+                <input type="radio"
+                       id="major"
+                       name="severity"
+                       value="major"
+                       checked>
+                <label for="major">Major</label>
+                <br>
+                <input type="radio"
+                       id="blocker"
+                       name="severity"
+                       value="blocker">
+                <label for="blocker">Blocker</label>
+                <br>
+                <input type="radio"
+                       id="critical"
+                       name="severity"
+                       value="critical">
+                <label for="critical">Critical</label>
+            </fieldset>
+        </section>
+        <hr>
+        <section>
+            <h2>4. Các bước tái hiện lỗi (Steps to Reproduce)</h2>
+            <ol>
+                <li>
+                    <input type="text"
+                           name="step1"
+                           value="Mở trang đăng nhập"
+                           size="70">
+                </li>
+                <br>
+                <li>
+                    <input type="text"
+                           name="step2"
+                           value="Nhập email hợp lệ và mật khẩu sai"
+                           size="70">
+                </li>
+                <br>
+                <li>
+                    <input type="text"
+                           name="step3"
+                           value="Nhấn nút Đăng nhập"
+                           size="70">
+                </li>
+            </ol>
+            <button type="button">+ Thêm bước</button>
+        </section>
+        <hr>
+        <section>
+            <h2>5. Kết quả thực tế & Mong đợi</h2>
+            <label for="actual">
+                Kết quả thực tế (Actual Result) *
+            </label>
+            <br>
+            <textarea id="actual" name="actual" rows="6" cols="80"
+                      placeholder="Mô tả chính xác những gì đang xảy ra..."></textarea>
+            <br><br>
+            <label for="expected">
+                Kết quả mong đợi (Expected Result) *
+            </label>
+            <br>
+            <textarea id="expected" name="expected" rows="6" cols="80"
+                      placeholder="Hệ thống nên hoạt động như thế nào theo thiết kế/yêu cầu"></textarea>
+        </section>
+        <hr>
+        <section>
+            <h2>6. Bằng chứng & Thông tin bổ sung</h2>
+            <label for="file">
+                Ảnh chụp màn hình / Video / Log
+            </label>
+            <br>
+            <input type="file" id="file" name="file"
+                   accept=".png,.jpg,.jpeg,.mp4,.txt,.log">
+            <p>
+                Hỗ trợ .png, .jpg, .mp4, .txt, .log (tối đa 150MB)
+            </p>
+            <label for="url">
+                URL trang bị lỗi (nếu có)
+            </label>
+            <br>
+            <input type="url" id="url" name="url" size="80"
+                   placeholder="https://example.com/login">
+            <br><br>
+            <label for="ghichu">
+                Ghi chú thêm cho Developer
+            </label>
+            <br>
+            <textarea id="ghichu" name="ghichu" rows="6" cols="80"
+                      placeholder="Thông tin bổ sung: browser version, tài khoản test, log console..."></textarea>
+        </section>
+        <hr>
+        <section>
+            <button type="reset">Làm lại</button>
+            <button type="submit">Gửi báo cáo lỗi</button>
+        </section>
+    <hr>
+    <footer>
+        <p>
+            © Khoa Công nghệ Thông tin - Biểu mẫu Bug Report dùng trong
+            giảng dạy Kiểm thử phần mềm & Quy trình phát triển phần mềm.
+        </p>
+        <p>
+            Đây là kỹ năng cực kỳ quan trọng khi đi làm
+            (QA, Developer, Product Owner).
+        </p>
+    </footer>
+    <br>
+    <hr>
+    <header>
+        <h1 align="center">VIETNAM FUTURE TECH 2026</h1>
+        <p align="center">
+            Lịch hội thảo đa phòng - ngày 19/09/2026
+        </p>
+    </header>
+    <h2 align="center">CHƯƠNG TRÌNH HỘI THẢO CHÍNH THỨC</h2>
+    <table border="1"
+           cellpadding="10"
+           cellspacing="0"
+           width="100%">
+        <tr>
+            <th>Thời gian</th>
+            <th>
+                Phòng A<br>
+                Innovation
+            </th>
+            <th>
+                Phòng B<br>
+                Web & UX
+            </th>
+            <th>
+                Phòng C<br>
+                Security
+            </th>
+            <th>
+                Phòng D<br>
+                Data
+            </th>
+            <th>Kênh trực tuyến</th>
+        </tr>
+        <tr>
+            <th>08:00 – 08:30</th>
+            <td colspan="4" align="center">
+                Đón khách, đăng ký và networking
+            </td>
+            <td align="center">
+                Kiểm tra đường truyền
+            </td>
+        </tr>
+        <tr>
+            <th>08:30 – 09:00</th>
+            <td colspan="5" align="center">
+                <b>Khai mạc toàn thể</b>
+                <br>
+                Xu hướng công nghệ Việt Nam 2026
+            </td>
+        </tr>
+        <tr>
+            <th>09:00 – 10:00</th>
+            <td colspan="4" align="center">
+                <b>Keynote</b>
+                <br>
+                AI tạo sinh: từ phòng lab đến doanh nghiệp
+            </td>
+            <td align="center">
+                <b>Livestream</b>
+                <br>
+                Keynote + phụ đề
+            </td>
+        </tr>
+        <tr>
+            <th>10:00 – 10:30</th>
+            <td rowspan="2" align="center">
+                <b>Workshop</b>
+                <br><br>
+                Xây dựng AI Agent
+            </td>
+            <td align="center">
+                <b>Talk</b>
+                <br>
+                Web Accessibility
+            </td>
+            <td rowspan="3" align="center">
+                <b>Lab chuyên sâu</b>
+                <br><br>
+                Ứng cứu sự cố an ninh mạng
+            </td>
+            <td rowspan="2" align="center">
+                <b>Workshop</b>
+                <br><br>
+                Data Pipeline thời gian thực
+            </td>
+            <td align="center">
+                Phỏng vấn diễn giả
+            </td>
+        </tr>
+        <tr>
+            <th>10:30 – 11:00</th>
+            <td align="center">
+                <b>Talk</b>
+                <br>
+                Thiết kế UX cho SaaS
+            </td>
+            <td align="center">
+                Q&A trực tuyến
+            </td>
+        </tr>
+        <tr>
+            <th>11:00 – 11:30</th>
+            <td align="center">
+                <b>Demo</b>
+                <br>
+                Computer Vision
+            </td>
+            <td align="center">
+                <b>Talk</b>
+                <br>
+                Web Performance
+            </td>
+            <td colspan="2" align="center">
+                <b>Mini panel</b>
+                <br>
+                Dữ liệu mở và quyền riêng tư
+            </td>
+        </tr>
+        <tr>
+            <th>11:30 – 13:30</th>
+            <td colspan="5" align="center">
+                <b>Nghỉ trưa</b>
+                — triển lãm sản phẩm tại sảnh trung tâm
+            </td>
+        </tr>
+        <tr>
+            <th>13:30 – 14:00</th>
+            <td rowspan="2" align="center">
+                <b>Workshop</b>
+                <br><br>
+                Prompt Engineering thực chiến
+            </td>
+            <td colspan="2" align="center">
+                <b>Panel</b>
+                <br>
+                Nghề nghiệp công nghệ trong kỷ nguyên AI
+            </td>
+            <td align="center">
+                <b>Talk</b>
+                <br>
+                Lakehouse Architecture
+            </td>
+            <td align="center">
+                Livestream Panel
+            </td>
+        </tr>
+        <tr>
+            <th>14:00 – 14:30</th>
+            <td align="center">
+                <b>Talk</b>
+                <br>
+                Design System
+            </td>
+            <td align="center">
+                <b>Talk</b>
+                <br>
+                Zero Trust
+            </td>
+            <td rowspan="2" align="center">
+                <b>Lab</b>
+                <br><br>
+                Phân tích dữ liệu với Python
+            </td>
+            <td align="center">
+                Hỏi đáp nghề nghiệp
+            </td>
+        </tr>
+        <tr>
+            <th>14:30 – 15:00</th>  
+            <td align="center">
+                <b>Demo</b>
+                <br>
+                Robot tự hành
+            </td>
+            <td align="center">
+                <b>Talk</b>
+                <br>
+                Micro Frontends
+            </td>
+            <td align="center">
+                <b>Talk</b>
+                <br>
+                Cloud Security
+            </td>
+            <td align="center">
+                Tóm tắt phiên chiều
+            </td>
+        </tr>
+        <tr>
+            <th>15:00 – 15:30</th>
+            <td colspan="5" align="center">
+                <b>Tea break và kết nối doanh nghiệp</b>
+            </td>
+        </tr>
+        <tr>
+            <th>15:30 – 16:00</th>
+            <td rowspan="2" colspan="2" align="center">
+                <b>Mini Hackathon</b>
+                <br><br>
+                Giải pháp thành phố thông minh
+            </td>
+            <td align="center">
+                <b>Lightning Talks</b>
+                <br>
+                5 chủ đề bảo mật
+            </td>
+            <td rowspan="2" align="center">
+                <b>Chuẩn bị tổng kết</b>
+                <br>
+                Triển lãm dữ liệu
+            </td>
+            <td align="center">
+                Watch Party
+            </td>
+        </tr>
+        <tr>
+            <th>16:00 – 16:30</th>
+            <td align="center">
+                <b>Trao giải</b>
+                <br>
+                Security Challenge
+            </td>
+            <td align="center">
+                <b>Bế mạc</b>
+                <br>
+                Công bố giải thưởng
+            </td>
+        </tr>
+        <tr>
+            <td colspan="6" align="center">
+                <b>
+                    Check-in trước 15 phút đối với các workshop
+                    yêu cầu đăng ký trước.
+                </b>
+            </td>
+        </tr>
+    </table>
+    <br>
+    <p><b>CHú thích:</b></p>
+    <ul>
+        <li>Phiên toàn thể</li>
+        <li>Workshop/Lab</li>
+        <li>Talk/Demo</li>
+        <li>Panel</li>
+        <li>Trực tuyến</li>
+    </ul>
+</main>
+</body>
+</html>

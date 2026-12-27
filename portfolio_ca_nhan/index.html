@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio cá nhân giới thiệu bản thân, kỹ năng và các dự án đã thực hiện.">
+    <title>Portfolio cá nhân | Phan Minh Trí</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <!-- Thanh điều hướng -->
+    <header class="dauTrang" id="trangChu">
+        <div class="khung thanhDieuHuong">
+            <a class="logo" href="#trangChu">PORTFOLIO<span>.</span></a>
+
+            <button class="nutMenu" id="nutMenu" type="button"
+                    aria-label="Mở menu" aria-expanded="false" aria-controls="menuChinh">
+                <span></span><span></span><span></span>
+            </button>
+
+            <nav class="menuChinh" id="menuChinh">
+                <a href="#trangChu">Trang chủ</a>
+                <a href="#gioiThieu">Giới thiệu</a>
+                <a href="#kyNang">Kỹ năng</a>
+                <a href="#duAn">Dự án</a>
+                <a href="#hocVan">Học vấn</a>
+                <a href="#lienHe">Liên hệ</a>
+                <a class="nutCV" href="c:\Users\ASUS\Documents\CV_PhanMInhTri.pdf" target="_blank" rel="noopener">Xem CV</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- 1. Giới thiệu đầu trang -->
+        <section class="phanDau khung">
+            <div class="noiDungDau">
+                <p class="nhanNho">XIN CHÀO, MÌNH LÀ</p>
+                <h1>Phan Minh Trí</h1>
+                <h2>Sinh viên Công nghệ thông tin <span>— Định hướng Frontend Developer/Data Analyst</span></h2>
+                <p class="moTaDau">
+                    Mình yêu thích việc xây dựng website trực quan, dễ sử dụng
+                    và luôn muốn học hỏi thêm những công nghệ mới.
+                </p>
+                <div class="nhomNut">
+                    <a class="nut nutChinh" href="#duAn">Xem dự án</a>
+                    <a class="nut nutPhu" href="#lienHe">Liên hệ</a>
+                </div>
+            </div>
+            <div class="anhDaiDien">
+                <img src="./images/Avatar.jpg" alt="Ảnh đại diện">
+            </div>
+        </section>
+
+        <!-- 2. Giới thiệu bản thân -->
+        <section class="phan sectionNen" id="gioiThieu">
+            <div class="khung">
+                <div class="tieuDePhan">
+                    <p class="nhanNho">TÌM HIỂU VỀ MÌNH</p>
+                    <h2>Giới thiệu bản thân</h2>
+                </div>
+
+                <div class="gioiThieu">
+                    <div>
+                        <p>
+                            Mình là Phan Minh Trí, hiện đang là sinh viên tại Trường Đại học Sư phạm Kỹ thuật - ĐHĐN,
+                            chuyên ngành công nghệ thông tin. Trong quá trình học tập, mình đã
+                            được tiếp cận với lập trình, thiết kế giao diện và xây dựng
+                            các sản phẩm website cơ bản.
+                        </p>
+                        <p>
+                            Mình yêu thích tìm hiểu và học hỏi, có tinh thần
+                            trách nhiệm và luôn cố gắng hoàn thành công việc đúng thời hạn.
+                            Mục tiêu của mình là củng cố kiến thức nền tảng, tích lũy kinh
+                            nghiệm qua các dự án thực tế và phát triển theo định hướng cá nhân.
+                        </p>
+                    </div>
+
+                    <div class="thongTinCaNhan">
+                        <div><span>Họ tên</span><strong>Phan Minh Trí</strong></div>
+                        <div><span>Trường</span><strong>Đại học Sư phạm Kỹ thuật - ĐHĐN</strong></div>
+                        <div><span>Ngành học</span><strong>Công nghệ thông tin</strong></div>
+                        <div><span>Email</span><strong>tyrantphan397@gmail.com</strong></div>
+                    </div>
+                </div>
+
+                <div class="diemManh">
+                    <article class="theDiemManh">
+                        <span class="soDiem">01</span>
+                        <h3>Ham học hỏi</h3>
+                        <p>Chủ động tìm hiểu kiến thức và công nghệ mới.</p>
+                    </article>
+                    <article class="theDiemManh">
+                        <span class="soDiem">02</span>
+                        <h3>Có trách nhiệm</h3>
+                        <p>Cố gắng hoàn thành nhiệm vụ được giao đúng hạn.</p>
+                    </article>
+                    <article class="theDiemManh">
+                        <span class="soDiem">03</span>
+                        <h3>Làm việc nhóm</h3>
+                        <p>Lắng nghe, trao đổi và phối hợp với các thành viên.</p>
+                    </article>
+                </div>
+
+                <a class="lienKetCV" href="c:\Users\ASUS\Documents\CV_PhanMInhTri.pdf" target="_blank" rel="noopener">Mở CV ↗</a>
+            </div>
+        </section>
+
+        <!-- 3. Kỹ năng -->
+        <section class="phan khung" id="kyNang">
+            <div class="tieuDePhan">
+                <p class="nhanNho">NHỮNG GÌ MÌNH CÓ</p>
+                <h2>Kỹ năng</h2>
+                <p>Các kỹ năng dưới đây là mức độ tự đánh giá của bản thân.</p>
+            </div>
+
+            <div class="nhomKyNang">
+                <div class="hopKyNang">
+                    <h3>Kỹ năng chuyên môn</h3>
+
+                    <div class="kyNang">
+                        <div class="dongKyNang"><span>HTML5</span><span>Cơ bản</span></div>
+                        <div class="thanhNen"><div class="thanhTienDo" style="width: 60%"></div></div>
+                    </div>
+                    <div class="kyNang">
+                        <div class="dongKyNang"><span>CSS3</span><span>Cơ bản</span></div>
+                        <div class="thanhNen"><div class="thanhTienDo" style="width: 60%"></div></div>
+                    </div>
+                    <div class="kyNang">
+                        <div class="dongKyNang"><span>JavaScript</span><span>Cơ bản</span></div>
+                        <div class="thanhNen"><div class="thanhTienDo" style="width: 40%"></div></div>
+                    </div>
+                    <div class="kyNang">
+                        <div class="dongKyNang"><span>Java</span><span>Cơ bản</span></div>
+                        <div class="thanhNen"><div class="thanhTienDo" style="width: 50%"></div></div>
+                    </div>
+                </div>
+
+                <div class="hopKyNang">
+                    <h3>Kỹ năng bổ trợ</h3>
+                    <div class="theKyNang">
+                        <span>🤝</span><div><strong>Làm việc nhóm</strong><small>Biết phối hợp và trao đổi công việc.</small></div>
+                    </div>
+                    <div class="theKyNang">
+                        <span>🎤</span><div><strong>Thuyết trình</strong><small>Có thể trình bày nội dung đã chuẩn bị.</small></div>
+                    </div>
+                    <div class="theKyNang">
+                        <span>⏱️</span><div><strong>Quản lý thời gian</strong><small>Biết sắp xếp thứ tự ưu tiên công việc.</small></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Dự án cá nhân -->
+        <section class="phan sectionNen" id="duAn">
+            <div class="khung">
+                <div class="tieuDePhan">
+                    <p class="nhanNho">SẢN PHẨM ĐÃ THỰC HIỆN</p>
+                    <h2>Dự án cá nhân</h2>
+                    <p>Một số dự án học tập và sản phẩm cá nhân của mình.</p>
+                </div>
+
+                <div class="boLocDuAn" aria-label="Lọc dự án">
+                    <button class="nutLoc dangChon" type="button" data-loai="tatCa">Tất cả</button>
+                    <button class="nutLoc" type="button" data-loai="website">Website</button>
+                    <button class="nutLoc" type="button" data-loai="ungDung">Ứng dụng</button>
+                    <button class="nutLoc" type="button" data-loai="giaoDien">Thiết kế giao diện</button>
+                </div>
+
+                <div class="luoiDuAn">
+                    <article class="theDuAn" data-nhom="website">
+                        <img src="images/du-an-1.jpg" alt="Hình minh họa dự án website bán hàng">
+                        <div class="noiDungDuAn">
+                            <p class="loaiDuAn">WEBSITE</p>
+                            <h3>Website giới thiệu sản phẩm</h3>
+                            <p>Website trình bày danh sách sản phẩm với bố cục rõ ràng và dễ sử dụng.</p>
+                            <div class="congNghe"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                            <div class="lienKetDuAn">
+                                <button class="nutChiTiet" type="button" data-du-an="duAnMot">Xem chi tiết ↗</button>
+                                <a href="https://github.com/" target="_blank" rel="noopener">Mã nguồn ↗</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="theDuAn" data-nhom="ungDung">
+                        <img src="images/du-an-2.jpg" alt="Hình minh họa dự án ứng dụng quản lý">
+                        <div class="noiDungDuAn">
+                            <p class="loaiDuAn">ỨNG DỤNG</p>
+                            <h3>Ứng dụng quản lý thư viện</h3>
+                            <p>Chương trình quản lý thông tin tài liệu và người dùng trong thư viện.</p>
+                            <div class="congNghe"><span>Java</span><span>OOP</span></div>
+                            <div class="lienKetDuAn">
+                                <button class="nutChiTiet" type="button" data-du-an="duAnHai">Xem chi tiết ↗</button>
+                                <a href="https://github.com/mtri3907/QuanLySachThuVien" target="_blank" rel="noopener">Mã nguồn ↗</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="theDuAn" data-nhom="giaoDien">
+                        <img src="images/du-an-3.jpg" alt="Hình minh họa dự án thiết kế giao diện">
+                        <div class="noiDungDuAn">
+                            <p class="loaiDuAn">THIẾT KẾ GIAO DIỆN</p>
+                            <h3>Giao diện trang cá nhân</h3>
+                            <p>Thiết kế giao diện portfolio tập trung vào thông tin và trải nghiệm người xem.</p>
+                            <div class="congNghe"><span>HTML</span><span>CSS Grid</span><span>Flexbox</span></div>
+                            <div class="lienKetDuAn">
+                                <button class="nutChiTiet" type="button" data-du-an="duAnBa">Xem chi tiết ↗</button>
+                                <a href="https://github.com/" target="_blank" rel="noopener">Mã nguồn ↗</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Học vấn, kinh nghiệm và hoạt động -->
+        <section class="phan khung" id="hocVan">
+            <div class="tieuDePhan">
+                <p class="nhanNho">QUÁ TRÌNH PHÁT TRIỂN</p>
+                <h2>Học vấn và hoạt động</h2>
+            </div>
+
+            <div class="dongThoiGian">
+                <article class="mocThoiGian">
+                    <span class="nutMoc"></span>
+                    <p class="thoiGian">2025</p>
+                    <h3>Dự án học phần — Thực hành thiết kế Web</h3>
+                    <p>Tham gia xây dựng sản phẩm, thực hành phân chia công việc và hoàn thiện bài tập nhóm.</p>
+                </article>
+                <article class="mocThoiGian">
+                    <span class="nutMoc"></span>
+                    <p class="thoiGian">2026</p>
+                    <h3>Hoạt động học tập — Xây dựng Portfolio Cá Nhân</h3>
+                    <p>Vai trò của hạt động là để sinh viên củng cố kiến thức và xây dựng dự án đầu tiên của riêng mình</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- 6. Liên hệ -->
+        <section class="phan sectionNen" id="lienHe">
+            <div class="khung">
+                <div class="tieuDePhan">
+                    <p class="nhanNho">HÃY KẾT NỐI VỚI MÌNH</p>
+                    <h2>Liên hệ</h2>
+                    <p>Nếu bạn muốn trao đổi hoặc hợp tác, hãy gửi lời nhắn cho mình.</p>
+                </div>
+
+                <div class="khuVucLienHe">
+                    <div class="thongTinLienHe">
+                        <h3>Thông tin liên hệ</h3>
+                        <p>Email: <a href="mailto:tyrantphan397@gmail.com">tyrantphan397@gmail.com</a></p>
+                        <p>GitHub: <a href="https://github.com/mtri3907" target="_blank" rel="noopener">github.com/mtri3907</a></p>
+                    </div>
+
+                    <form class="bieuMau" id="bieuMauLienHe" novalidate>
+                        <div class="motTruong">
+                            <label for="hoTen">Họ và tên</label>
+                            <input type="text" id="hoTen" name="hoTen" placeholder="Nhập họ và tên">
+                            <small class="loiTruong" id="loiHoTen"></small>
+                        </div>
+                        <div class="motTruong">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="example@gmail.com">
+                            <small class="loiTruong" id="loiEmail"></small>
+                        </div>
+                        <div class="motTruong">
+                            <label for="chuDe">Chủ đề</label>
+                            <input type="text" id="chuDe" name="chuDe" placeholder="Nhập chủ đề">
+                            <small class="loiTruong" id="loiChuDe"></small>
+                        </div>
+                        <div class="motTruong">
+                            <label for="noiDung">Nội dung</label>
+                            <textarea id="noiDung" name="noiDung" rows="5" placeholder="Nội dung tin nhắn..."></textarea>
+                            <small class="loiTruong" id="loiNoiDung"></small>
+                        </div>
+                        <button class="nut nutChinh" type="submit">Gửi tin nhắn</button>
+                        <p class="thongBaoGui" id="thongBaoGui" aria-live="polite">
+                            Đây là biểu mẫu mô phỏng, thông tin chưa được gửi đi.
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 7. Chân trang -->
+    <footer class="chanTrang">
+        <div class="khung noiDungChanTrang">
+            <div>
+                <a class="logo logoChanTrang" href="#trangChu">PORTFOLIO<span>.</span></a>
+                <p>Phan Minh Trí — Portfolio cá nhân</p>
+            </div>
+            <div class="lienKetChanTrang">
+                <a href="https://github.com/mtri3907" target="_blank" rel="noopener">GitHub</a>
+                <a href="mailto:tyrantphan397@gmail.com">Email</a>
+            </div>
+            <p class="banQuyen">© <span id="namHienTai"></span> Phan Minh Trí. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <button class="nutDauTrang" id="nutDauTrang" type="button" aria-label="Về đầu trang">↑</button>
+
+    <!-- Hộp thoại xem chi tiết dự án -->
+    <div class="lopPhu" id="lopPhu" aria-hidden="true">
+        <section class="hopThoai" role="dialog" aria-modal="true" aria-labelledby="tieuDeHopThoai">
+            <button class="nutDong" id="nutDong" type="button" aria-label="Đóng hộp thoại">×</button>
+            <p class="nhanNho">CHI TIẾT DỰ ÁN</p>
+            <h2 id="tieuDeHopThoai">Portfolio Cá Nhân</h2>
+            <div id="noiDungHopThoai"></div>
+        </section>
+    </div>
+</body>
+</html>

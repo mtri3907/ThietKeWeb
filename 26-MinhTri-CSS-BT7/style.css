@@ -1,0 +1,156 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+.khung {
+    width: 100%;
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.dauTrang {
+    background-color: #232d46;
+    border-bottom: 1px solid #ddd;
+}
+
+.dauTrang .khung {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 16px 0;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #e2ecef;
+}
+
+.thanhDieuHuong {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.thanhDieuHuong a {
+    text-decoration: none;
+    color: #ffffff;
+    padding: 8px 12px;
+}
+
+.sanpham {
+    padding: 30px 0;
+}
+
+h1 {
+    font-size: 32px;
+    line-height: 1.2;
+    margin-bottom: 24px;
+}
+
+.luoiSanPham {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.hopSanPham {
+    background-color: #ffffff;
+    border: 2px solid #ccc;
+    border-radius: 12px;
+    padding: 16px;
+    transition: transform 300ms ease-out, border-color 300ms ease-out;
+}
+
+.hopSanPham:hover {
+    transform: translateY(-7px);
+    border-color: #405ba1;
+}
+
+.hopSanPham h3 {
+    font-size: 20px;
+    line-height: 1.2;
+    margin-bottom: 10px;
+}
+
+.hopSanPham img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    display: block;
+    border: 1px solid #504e4e;
+    border-radius: 5px;
+}
+
+.hopSanPham p {
+    margin-top: 10px;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+@media (max-width: 599px) {
+    .dauTrang .khung {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+
+    .luoiSanPham {
+        grid-template-columns: 1fr;
+    }
+
+    h1 {
+        font-size: 28px;
+        text-align: center;
+    }
+
+    .hopSanPham p {
+        font-size: 12px;
+    }
+}
+
+@media (min-width: 600px) and (max-width: 1023px) {
+    .dauTrang .khung {
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .luoiSanPham {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    h1 {
+        font-size: 30px;
+        text-align: center;
+    }
+
+    .hopSanPham p {
+        font-size: 14px;
+    }
+}
+
+@media (min-width: 1024px) {
+    .luoiSanPham {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    .hopSanPham p {
+        font-size: 16px;
+    }
+}

@@ -1,0 +1,335 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #17172e, #102b50);
+    color: white;
+    padding: 35px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+header h3 {
+    font-size: 36px;
+    margin-bottom: 12px;
+    color: #2a7f52;
+}
+
+section {
+    margin-bottom: 60px;
+}
+
+section h2 {
+    font-size: 25px;
+    margin-bottom: 10px;
+    color: #48c683;
+}
+
+.mota {
+    color: #aebbd2;
+    margin-bottom: 25px;
+}
+
+.luoi {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.the {
+    background: #b2afaf22;
+    border: 1px solid #b2afaf22;
+    border-radius: 22px;
+    min-height: 290px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    transition: 1s;
+}
+
+.the:hover {
+    background: #77777775;
+    transform: translateY(-8px);
+}
+
+.the p {
+    color: #bdc5d3;
+    font-size: 18px;
+    text-align: center;
+}
+
+.hinh {
+    width: 150px;
+    height: 150px;
+    border-radius: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 21px;
+    font-weight: bold;
+    transition: all 0.5s ease;
+}
+
+.scale {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.the:hover .scale {
+    transform: scale(1.25);
+}
+
+.rotate {
+    background: linear-gradient(135deg, #f093fb, #f5576c);
+}
+
+.the:hover .rotate {
+    transform: rotate(45deg);
+}
+
+.translate {
+    background: linear-gradient(135deg, #36d1dc, #00a8ff);
+}
+
+.the:hover .translate {
+    transform: translateY(-25px);
+}
+
+.skew {
+    background: linear-gradient(135deg, #38ef7d, #00d2a0);
+}
+
+.the:hover .skew {
+    transform: skewX(-15deg);
+}
+
+.combined {
+    background: linear-gradient(135deg, #ff758c, #ffda45);
+}
+
+.the:hover .combined {
+    transform: scale(1.15) rotate(15deg) translateY(-10px);
+}
+
+.vung3d {
+    perspective: 800px;
+}
+
+.flip {
+    position: relative;
+    transform-style: preserve-3d;
+}
+
+.the:hover .flip {
+    transform: rotateY(180deg);
+}
+
+.mat {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 18px;
+    backface-visibility: hidden;
+}
+
+.truoc {
+    background: linear-gradient(135deg, #c084fc, #f0abfc);
+}
+
+.sau {
+    background: linear-gradient(135deg, #00c6ff, #0072ff);
+    transform: rotateY(180deg);
+}
+
+.bounce {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.the:hover .bounce {
+    animation: nhay 0.5s infinite;
+}
+
+@keyframes nhay {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-35px);
+    }
+}
+
+.pulse {
+    background: linear-gradient(135deg, #f093fb, #f5576c);
+    border-radius: 50%;
+}
+
+.the:hover .pulse {
+    animation: phongto 1s infinite;
+}
+
+@keyframes phongto {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.2);
+    }
+}
+
+.spin {
+    background: linear-gradient(135deg, #36d1dc, #00a8ff);
+}
+
+.the:hover .spin {
+    animation: xoay 0.1s linear infinite;
+}
+
+@keyframes xoay {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.slide {
+    background: linear-gradient(135deg, #ff758c, #ffda45);
+}
+
+.the:hover .slide {
+    animation: truot 0.5s infinite alternate;
+}
+
+@keyframes truot {
+    from {
+        transform: translateX(-25px);
+    }
+    to {
+        transform: translateX(25px);
+    }
+}
+
+.color {
+    background: #38ef7d;
+}
+
+.the:hover .color {
+    animation: doimau 1.5s infinite alternate;
+}
+
+@keyframes doimau {
+    from {
+        background: #38ef7d;
+    }
+    to {
+        background: #ef3326;
+    }
+}
+
+.shake {
+    background: linear-gradient(135deg, #ff6b6b, #ff5722);
+}
+
+.the:hover .shake {
+    animation: rung 0.1s infinite;
+}
+
+@keyframes rung {
+    0%, 100% {
+        transform: translateX(0);
+    }
+    25% {
+        transform: translateX(-8px);
+    }
+    75% {
+        transform: translateX(8px);
+    }
+}
+
+.float {
+    background: linear-gradient(135deg, #38ef7d, #00d2a0);
+    border-radius: 50%;
+    color: rgb(6, 6, 6);
+    box-shadow: 0 0 20px #38ef7d;
+}
+
+.the:hover .float {
+    animation: bay 1.5s infinite ease-in-out;
+}
+
+@keyframes bay {
+    0%, 100% {
+        transform: translateY(0);
+        box-shadow: 0 0 15px #38ef7d;
+    }
+    50% {
+        transform: translateY(-20px);
+        box-shadow: 0 0 35px #38ef7d;
+    }
+}
+
+.vongxoay {
+    width: 105px;
+    height: 105px;
+    border: 6px solid rgba(255, 255, 255, 0.15);
+    border-top-color: #38ef7d;
+    border-radius: 50%;
+    transition: 0.3s;
+}
+
+.the:hover .vongxoay {
+    animation: xoay 0.5s linear infinite;
+}
+
+@media (max-width: 1000px) {
+    .luoi {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 700px) {
+    body {
+        padding: 20px;
+    }
+
+    .luoi {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .the {
+        min-height: 240px;
+    }
+
+    .hinh {
+        width: 115px;
+        height: 115px;
+        font-size: 17px;
+    }
+
+    .the p {
+        font-size: 14px;
+    }
+
+    header h1 {
+        font-size: 27px;
+    }
+}
+
+@media (max-width: 400px) {
+    .luoi {
+        grid-template-columns: 1fr;
+    }
+}

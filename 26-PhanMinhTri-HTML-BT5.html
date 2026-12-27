@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài thực hành 5</title>
+    <style>
+        #bai1 {
+            font-family: Arial;
+            color: #374151;
+            border: 1px solid #cccccc;
+            padding: 30px;
+            margin: 20px;
+        }
+        #bai1 p{
+            color: #777777;
+        }
+        #bai1 input[type="text"],
+        #bai1 input[type="email"],
+        #bai1 input[type="number"] {
+            display: block;
+            width: 100%;
+            padding: 10px;
+            border: 2px solid #9ca3af;
+            box-sizing: border-box;
+            margin-top: 5px;
+            margin-bottom: 15px;
+        }
+        #bai1 form > label {
+            display: block;
+            margin-top: 5px;
+            margin-bottom: 5px;
+        }
+        #bai1 input:required {
+            border-left: 5px solid #8541c8;
+        }
+        #bai1 input:optional {
+            border-left: 5px solid #9ca3af;
+        }
+        #bai1 input[type="email"]:invalid {
+            border-bottom: 4px solid #dc3545;
+        }
+        #bai1 input[type="emial"]:valid {
+            border-bottom: 4px solid #198754;
+        }
+        #bai1 input[type="number"]:in-range {
+            background-color: #e8fbf3;
+        }
+        #bai1 input[type="number"]:out-of-range {
+            background-color: #ffe5e5;
+        }
+        #bai1 input:read-only {
+            background-color: #e2e8f0;
+            font-weight: bold;
+        }
+        #bai1 input:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+        #bai1 form:focus-within {
+            outline: 2px solid #278c77;
+        }
+        #bai1 input:focus,
+        #bai1 button:focus {
+            outline: 3px solid orange;
+        }
+        #bai1 input[type="radio"]:focus {
+            outline: none;
+            border-bottom: 2px dashed purple;
+        }
+        #bai1 input[type="checkbox"]:checked + label,
+        #bai1 input[type="radio"]:checked + label {
+            background-color: #dcfce7;
+            font-weight: bold;
+        }
+        #bai1 .nhan-ten {
+            position: relative;
+        }
+        #bai1 .nhan-ten input {
+            margin-bottom: 15px;
+        }
+        #bai1 .nhan-ten label {
+            position: absolute;
+            left: 10px;
+            top: 10px;
+            color: #777777;
+            pointer-events: none;
+        }
+        #bai1 .nhan-ten input:placeholder-shown + label {
+            display: none;
+        }
+        #bai1 button {
+            background-color: #086080;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            cursor: pointer;
+        }
+        #bai1 button:hover {
+            background-color: #087da0;
+        }
+        #bai2 {
+            display: flex;
+            gap: 20px;
+            padding: 20px;
+            font-family: Arial;
+            color: #374151;
+        }
+        #bai2 .goi {
+            flex: 1;
+            padding: 30px;
+            border: 2px solid #d1d5db;
+            background-color: white;
+        }
+        #bai2 h2 {
+            color: #26796f;
+        }
+        #bai2 .gia {
+            color: #26796f;
+            font-size: 32px;
+            font-weight: bold;
+            margin: 30px 0;
+        }
+        #bai2 .nhan {
+            display: inline-block;
+            background-color: #fff1bd;
+            padding: 6px 12px;
+            color: #806b43;
+        }
+        #bai2 .chucnang {
+            line-height: 2;
+        }
+        #bai2 button {
+            background-color: #086080;
+            color: white;
+            border: none;
+            padding: 12px;
+        }
+        #bai2 .noibat {
+            background-color: #eef6ff;
+            border: 5px double #278c77;
+        }
+        #bai2 .sapramat button {
+            background-color: #8aafbd;
+        }
+    </style>
+</head>
+<body>
+    <div id="bai1">
+        <h2>Đặt lịch tư vấn</h2>
+        <p> Các mục * là bắt buộc. Biểu mẫu minh họa không gửi dữ liệu.</p>
+        <form>
+            <div class="nhan-ten">
+                <input type="text" id="hoten" placeholder=" " required>
+                <label for="hoten">Họ tên *</label>
+            </div>
+            <label for="email">Email *</label>
+            <input type="email" id="email"
+                   placeholder="ban@example.com" required>
+            <label for="tuoi">Tuổi (18–60) *</label>
+            <input type="number" id="tuoi"
+                   min="18" max="60" value="22" required>
+            <label for="mahoso">Mã hồ sơ</label>
+            <input type="text" id="mahoso"
+                   value="TV-2026-108" readonly>
+            <label for="uudai">Ưu đãi</label>
+            <input type="text" id="uudai"
+                   value="Chưa được mở" disabled>
+            <label for="ghichu">Ghi chú tùy chọn</label>
+            <input type="text" id="ghichu">
+            <fieldset>
+                <legend>Hình thức tư vấn</legend>
+                <input type="radio" id="tructuyen"
+                       name="hinhthuc" checked>
+                <label for="tructuyen">Trực tuyến - mặc định</label>
+                <br><br>
+                <input type="radio" id="taicenter"
+                       name="hinhthuc">
+                <label for="taicenter">Tại trung tâm</label>
+            </fieldset>
+            <br>
+            <input type="checkbox" id="dongy" required>
+            <label for="dongy">Tôi đồng ý được liên hệ tư vấn *</label>
+            <br><br>
+            <button type="reset">Khôi phục</button>
+        </form>
+    </div>
+    <div id="bai2">
+        <div class="goi">
+            <h2>Starter</h2>
+            <p>Dành cho dự án cá nhân.</p>
+            <div class="gia">99.000 đ</div>
+            <div class="chucnang">
+                <div>✓ 10 GB lưu trữ</div>
+                <div>✓ 1 website</div>
+                <div><del>✕ Hỗ trợ ưu tiên</del></div>
+            </div>
+        <p>○ Chọn Starter</p>
+            <button>Xem cách bắt đầu</button>
+        </div>
+        <div class="goi noibat">
+            <span class="nhan">Được đề xuất</span>
+            <h2>Professional</h2>
+            <p>Dành cho nhóm đang phát triển.</p>
+            <div class="gia">249.000 đ</div>
+            <div class="chucnang">
+                <div>✓ 100 GB lưu trữ</div>
+                <div>✓ 10 website</div>
+                <div>✓ Hỗ trợ ưu tiên</div>
+            </div>
+            <p>🔘 <b>Chọn Professional</b></p>
+            <button>Tìm hiểu nâng cấp</button>
+        </div>
+        <div class="goi sapramat">
+            <span class="nhan">Sắp ra mắt</span>
+            <h2>Enterprise</h2>
+            <p>Dành cho tổ chức lớn.</p>
+            <div class="gia">Liên hệ</div>
+            <div class="chucnang">
+                <div>✓ Hạ tầng riêng</div>
+                <div>✓ Quản trị tập trung</div>
+                <div>✓ Hỗ trợ chuyên biệt</div>
+            </div>
+            <p>○ Chưa mở đăng ký</p>
+            <button>Sắp ra mắt</button>
+        </div>
+    </div>
+</body>
+</html>

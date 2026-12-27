@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sound Store</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f0f3fc;
+            color: #293449;
+            line-height: 1.8;
+        }
+
+        .thanhdieuhuong {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background-color: #172943;
+            color: white;
+            padding: 14px 5%;
+        }
+
+        .tenhang {
+            display: inline-block;
+            font-size: 20px;
+            font-weight: bold;
+            margin-right: 35px;
+        }
+
+        .thanhdieuhuong a {
+            display: inline-block;
+            color: white;
+            text-decoration: none;
+            margin-right: 18px;
+        }
+
+        .thanhdieuhuong a:hover {
+            color: #a9c9ff;
+        }
+
+        .gioithieu {
+            max-width: 1050px;
+            margin: 20px auto;
+            padding: 0 15px;
+        }
+
+        .gioithieu h1 {
+            font-size: 36px;
+            margin-bottom: 15px;
+        }
+
+        .gioithieu p {
+            font-size: 18px;
+        }
+
+        .thesanpham {
+            position: relative;
+            width: 396px;
+            max-width: 100%;
+            margin: 25px auto;
+            background-color: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+        }
+
+        .anh {
+            position: relative;
+            height: 296px;
+            background-color: #c5d2e8;
+        }
+
+        .anh img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .lopphu {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(23, 41, 67, 0.08);
+            z-index: 1;
+        }
+
+        .giamgia {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            z-index: 2;
+            background-color: #d53c3c;
+            color: white;
+            padding: 7px 16px;
+            border-radius: 25px;
+            font-weight: bold;
+        }
+
+        .nutyeuthich {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            z-index: 2;
+            width: 48px;
+            height: 48px;
+            border: none;
+            border-radius: 50%;
+            background-color: white;
+            color: #b64b4b;
+            font-size: 24px;
+            cursor: pointer;
+        }
+
+        .thongtinsanpham {
+            padding: 22px 30px 30px;
+        }
+
+        .thongtinsanpham h2 {
+            margin: 0 0 15px;
+            font-size: 26px;
+        }
+
+        .thongtinsanpham p {
+            margin: 0 0 30px;
+            font-size: 18px;
+        }
+
+        .giasanpham {
+            margin-bottom: 30px;
+        }
+
+        .giamoi {
+            color: #2860b9;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .giacu {
+            color: #89909b;
+            font-size: 16px;
+            text-decoration: line-through;
+        }
+
+        .nutmua {
+            display: block;
+            width: 100%;
+            padding: 14px;
+            background-color: #2860c5;
+            color: white;
+            text-align: center;
+            text-decoration: none;
+            border-radius: 10px;
+            font-size: 18px;
+        }
+
+        .nutmua:hover,
+        .nutchat:hover {
+            background-color: #174b9f;
+        }
+
+        .noidung_benduoi {
+            max-width: 1050px;
+            margin: 50px auto;
+            padding: 25px;
+            background-color: white;
+            border-radius: 12px;
+        }
+
+        .noidung_benduoi h2 {
+            color: #172943;
+        }
+
+        .noidung_benduoi p {
+            font-size: 17px;
+        }
+
+        .nutchat {
+            position: fixed;
+            right: 20px;
+            bottom: 20px;
+            z-index: 200;
+            padding: 15px 28px;
+            border: none;
+            border-radius: 35px;
+            background-color: #2860c5;
+            color: white;
+            font-size: 17px;
+            cursor: pointer;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="thanhdieuhuong">
+        <span class="tenhang">SOUND STORE</span>
+        <a href="#trangchu">Trang chủ</a>
+        <a href="#sanpham">Sản phẩm</a>
+        <a href="#lienhe">Liên hệ</a>
+    </div>
+
+    <div class="gioithieu" id="trangchu">
+        <h1>Tai nghe cho những phút giây riêng</h1>
+        <p>
+            Bài thực hành position và z-index.
+            Cuộn trang để quan sát thanh điều hướng và nút Chat.
+        </p>
+    </div>
+
+    <div class="thesanpham" id="sanpham">
+        <div class="anh">
+            <img
+                src="https://placehold.co/396x296/b7cce8/172943?text=Tai+nghe"
+                alt="Tai nghe không dây">
+
+            <div class="lopphu"></div>
+
+            <div class="giamgia">
+                Giảm 20%
+            </div>
+
+            <button class="nutyeuthich" aria-label="Yêu thích">♡</button>
+        </div>
+
+        <div class="thongtinsanpham">
+            <h2>Tai nghe không dây</h2>
+            <p>
+                Thiết kế gọn nhẹ, đệm tai mềm mại,
+                phù hợp cho học tập và giải trí.
+            </p>
+            <div class="giasanpham">
+                <span class="giamoi">800.000đ</span>
+                <span class="giacu">1.000.000đ</span>
+            </div>
+            <a href="#lienhe" class="nutmua">Mua ngay</a>
+        </div>
+    </div>
+
+    <div class="noidung_benduoi" id="lienhe">
+        <h2>Thông tin sản phẩm</h2>
+        <p>
+            Tai nghe không dây mang đến trải nghiệm nghe nhạc
+            thuận tiện, phù hợp khi học tập, làm việc và giải trí.
+        </p>
+        <p>
+            Thiết kế gọn nhẹ giúp bạn dễ dàng mang theo khi đi học,
+            đi chơi hoặc di chuyển hằng ngày.
+        </p>
+
+        <h2>Ưu điểm nổi bật</h2>
+        <p>
+            Sản phẩm có thiết kế hiện đại, dễ sử dụng và phù hợp
+            với nhiều nhu cầu nghe nhạc khác nhau.
+        </p>
+        <p>
+            Bạn có thể sử dụng tai nghe để nghe nhạc, xem video
+            hoặc học ngoại ngữ.
+        </p>
+        <h2>Hướng dẫn mua hàng</h2>
+        <p>
+            Chọn sản phẩm, kiểm tra giá và nhấn nút Mua ngay
+            để chuyển đến phần liên hệ.
+        </p>
+        <p>
+            Hãy kéo trang xuống và kéo trở lại phía trên để
+            quan sát cách thanh điều hướng và nút Chat hoạt động.
+        </p>
+    </div>
+    <button class="nutchat">Chat</button>
+</body>
+</html>
